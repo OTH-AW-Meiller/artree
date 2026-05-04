@@ -25,7 +25,7 @@ const EDGE_ARROW_RADIUS = 0.42;
 const UP_VECTOR = new THREE.Vector3(0, 1, 0);
 
 const scene = new THREE.Scene();
-scene.fog = new THREE.FogExp2(0x0f1920, 0.015);
+scene.fog = new THREE.FogExp2(0x2f4a59, 0.012);
 
 const camera = new THREE.PerspectiveCamera(
   58,
@@ -45,8 +45,8 @@ controls.enableDamping = true;
 controls.minDistance = 20;
 controls.maxDistance = 220;
 
-scene.add(new THREE.AmbientLight(0xffffff, 0.65));
-const keyLight = new THREE.DirectionalLight(0xffffff, 0.95);
+scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+const keyLight = new THREE.DirectionalLight(0xffffff, 1.15);
 keyLight.position.set(24, 28, 28);
 scene.add(keyLight);
 
