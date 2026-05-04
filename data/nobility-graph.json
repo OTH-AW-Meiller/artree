@@ -1,0 +1,470 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-04T07:09:56.963Z",
+    "theme": "Verwandtschaftsbeziehungen im Adel",
+    "nodeCount": 34,
+    "linkCount": 44
+  },
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "Louise von Goldenau",
+      "house": "Goldenau",
+      "title": "Herzogin von Goldenau",
+      "gender": "f"
+    },
+    {
+      "id": "n2",
+      "name": "Ferdinand von Dornburg",
+      "house": "Dornburg",
+      "title": "Herzog von Dornburg",
+      "gender": "m"
+    },
+    {
+      "id": "n3",
+      "name": "Rudolf von Silbersee",
+      "house": "Silbersee",
+      "title": "Baron von Silbersee",
+      "gender": "m"
+    },
+    {
+      "id": "n4",
+      "name": "Rudolf von Falkenwald",
+      "house": "Falkenwald",
+      "title": "Herzog von Falkenwald",
+      "gender": "m"
+    },
+    {
+      "id": "n5",
+      "name": "Eleonore von Falkenwald",
+      "house": "Falkenwald",
+      "title": "Gräfin von Falkenwald",
+      "gender": "f"
+    },
+    {
+      "id": "n6",
+      "name": "Leopold von Rosenmark",
+      "house": "Rosenmark",
+      "title": "Fürst von Rosenmark",
+      "gender": "m"
+    },
+    {
+      "id": "n7",
+      "name": "Beatrix von Goldenau",
+      "house": "Goldenau",
+      "title": "Fürstin von Goldenau",
+      "gender": "f"
+    },
+    {
+      "id": "n8",
+      "name": "Louise von Rosenmark",
+      "house": "Rosenmark",
+      "title": "Fürstin von Rosenmark",
+      "gender": "f"
+    },
+    {
+      "id": "n9",
+      "name": "Ferdinand von Silbersee",
+      "house": "Silbersee",
+      "title": "Baron von Silbersee",
+      "gender": "m"
+    },
+    {
+      "id": "n10",
+      "name": "Wilhelm von Dornburg",
+      "house": "Dornburg",
+      "title": "Herzog von Dornburg",
+      "gender": "m"
+    },
+    {
+      "id": "n11",
+      "name": "Ferdinand von Dornburg",
+      "house": "Dornburg",
+      "title": "Graf von Dornburg",
+      "gender": "m"
+    },
+    {
+      "id": "n12",
+      "name": "Rudolf von Silbersee",
+      "house": "Silbersee",
+      "title": "Fürst von Silbersee",
+      "gender": "m"
+    },
+    {
+      "id": "n13",
+      "name": "Helene von Silbersee",
+      "house": "Silbersee",
+      "title": "Fürstin von Silbersee",
+      "gender": "f"
+    },
+    {
+      "id": "n14",
+      "name": "Beatrix von Goldenau",
+      "house": "Goldenau",
+      "title": "Herzogin von Goldenau",
+      "gender": "f"
+    },
+    {
+      "id": "n15",
+      "name": "Ferdinand von Goldenau",
+      "house": "Goldenau",
+      "title": "Baron von Goldenau",
+      "gender": "m"
+    },
+    {
+      "id": "n16",
+      "name": "Louise von Dornburg",
+      "house": "Dornburg",
+      "title": "Fürstin von Dornburg",
+      "gender": "f"
+    },
+    {
+      "id": "n17",
+      "name": "Louise von Silbersee",
+      "house": "Silbersee",
+      "title": "Gräfin von Silbersee",
+      "gender": "f"
+    },
+    {
+      "id": "n18",
+      "name": "Leopold von Nordhain",
+      "house": "Nordhain",
+      "title": "Fürst von Nordhain",
+      "gender": "m"
+    },
+    {
+      "id": "n19",
+      "name": "Isolde von Goldenau",
+      "house": "Goldenau",
+      "title": "Baronin von Goldenau",
+      "gender": "f"
+    },
+    {
+      "id": "n20",
+      "name": "Theodor von Dornburg",
+      "house": "Dornburg",
+      "title": "Baron von Dornburg",
+      "gender": "m"
+    },
+    {
+      "id": "n21",
+      "name": "Wilhelm von Nordhain",
+      "house": "Nordhain",
+      "title": "Baron von Nordhain",
+      "gender": "m"
+    },
+    {
+      "id": "n22",
+      "name": "Louise von Rosenmark",
+      "house": "Rosenmark",
+      "title": "Gräfin von Rosenmark",
+      "gender": "f"
+    },
+    {
+      "id": "n23",
+      "name": "Konrad von Nordhain",
+      "house": "Nordhain",
+      "title": "Herzog von Nordhain",
+      "gender": "m"
+    },
+    {
+      "id": "n24",
+      "name": "Wilhelm von Rosenmark",
+      "house": "Rosenmark",
+      "title": "Graf von Rosenmark",
+      "gender": "m"
+    },
+    {
+      "id": "n25",
+      "name": "Ferdinand von Falkenwald",
+      "house": "Falkenwald",
+      "title": "Graf von Falkenwald",
+      "gender": "m"
+    },
+    {
+      "id": "n26",
+      "name": "Wilhelm von Silbersee",
+      "house": "Silbersee",
+      "title": "Graf von Silbersee",
+      "gender": "m"
+    },
+    {
+      "id": "n27",
+      "name": "Beatrix von Falkenwald",
+      "house": "Falkenwald",
+      "title": "Fürstin von Falkenwald",
+      "gender": "f"
+    },
+    {
+      "id": "n28",
+      "name": "Theodor von Nordhain",
+      "house": "Nordhain",
+      "title": "Herzog von Nordhain",
+      "gender": "m"
+    },
+    {
+      "id": "n29",
+      "name": "Mathilde von Nordhain",
+      "house": "Nordhain",
+      "title": "Fürstin von Nordhain",
+      "gender": "f"
+    },
+    {
+      "id": "n30",
+      "name": "Albrecht von Dornburg",
+      "house": "Dornburg",
+      "title": "Baron von Dornburg",
+      "gender": "m"
+    },
+    {
+      "id": "n31",
+      "name": "Friedrich von Goldenau",
+      "house": "Goldenau",
+      "title": "Graf von Goldenau",
+      "gender": "m"
+    },
+    {
+      "id": "n32",
+      "name": "Karl von Falkenwald",
+      "house": "Falkenwald",
+      "title": "Fürst von Falkenwald",
+      "gender": "m"
+    },
+    {
+      "id": "n33",
+      "name": "Johanna von Silbersee",
+      "house": "Silbersee",
+      "title": "Fürstin von Silbersee",
+      "gender": "f"
+    },
+    {
+      "id": "n34",
+      "name": "Beatrix von Silbersee",
+      "house": "Silbersee",
+      "title": "Baronin von Silbersee",
+      "gender": "f"
+    }
+  ],
+  "links": [
+    {
+      "source": "n14",
+      "target": "n15",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n10",
+      "target": "n11",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n11",
+      "target": "n16",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n16",
+      "target": "n20",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n20",
+      "target": "n30",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n3",
+      "target": "n9",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n9",
+      "target": "n12",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n13",
+      "target": "n17",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n17",
+      "target": "n26",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n33",
+      "target": "n34",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n4",
+      "target": "n5",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n5",
+      "target": "n25",
+      "relationship": "sibling"
+    },
+    {
+      "source": "n3",
+      "target": "n6",
+      "relationship": "alliance"
+    },
+    {
+      "source": "n3",
+      "target": "n29",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n4",
+      "target": "n8",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n5",
+      "target": "n4",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n6",
+      "target": "n8",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n8",
+      "target": "n24",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n9",
+      "target": "n13",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n9",
+      "target": "n29",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n10",
+      "target": "n11",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n10",
+      "target": "n27",
+      "relationship": "alliance"
+    },
+    {
+      "source": "n10",
+      "target": "n14",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n11",
+      "target": "n30",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n12",
+      "target": "n27",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n13",
+      "target": "n23",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n15",
+      "target": "n12",
+      "relationship": "alliance"
+    },
+    {
+      "source": "n16",
+      "target": "n25",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n17",
+      "target": "n13",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n20",
+      "target": "n30",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n22",
+      "target": "n24",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n22",
+      "target": "n33",
+      "relationship": "alliance"
+    },
+    {
+      "source": "n23",
+      "target": "n28",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n24",
+      "target": "n27",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n25",
+      "target": "n4",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n25",
+      "target": "n8",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n26",
+      "target": "n34",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n30",
+      "target": "n19",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n31",
+      "target": "n7",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n32",
+      "target": "n5",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n32",
+      "target": "n33",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n33",
+      "target": "n25",
+      "relationship": "spouse"
+    },
+    {
+      "source": "n34",
+      "target": "n3",
+      "relationship": "parent-child"
+    },
+    {
+      "source": "n34",
+      "target": "n25",
+      "relationship": "alliance"
+    }
+  ]
+}

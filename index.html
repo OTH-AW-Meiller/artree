@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adelsnetzwerk - 3D Force Graph</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <h1>Adelsnetzwerk</h1>
+      <p>Gerichtetes force-basiertes 3D Knoten-Kantendiagramm</p>
+      <p>Pfeile zeigen die Richtung von Quelle zu Ziel.</p>
+      <div class="legend">
+        <span><i class="dot parent-child"></i> Elternteil-Kind</span>
+        <span><i class="dot spouse"></i> Ehe</span>
+        <span><i class="dot sibling"></i> Geschwister</span>
+        <span><i class="dot alliance"></i> Bündnis</span>
+      </div>
+      <button id="reheatButton" type="button">Simulation neu anstoßen</button>
+      <p class="hint">Drehen: Maus · Zoom: Mausrad · Shift + Ziehen auf Knoten: Verschieben in Bildschirmebene</p>
+    </div>
+
+    <div id="tooltip" class="tooltip" aria-live="polite"></div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.166.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.166.1/examples/jsm/"
+        }
+      }
+    </script>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
