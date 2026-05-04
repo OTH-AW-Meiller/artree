@@ -21,3 +21,7 @@ Die Daten liegen in einer JSON-Datei und werden per Generator zufällig erzeugt.
    - `http://localhost:8080`
 
 Hinweis: Die Seite sollte nicht direkt via `file://` geöffnet werden, da `fetch` für JSON dann meist blockiert wird.
+
+## Gehostete Version
+
+[Zur gehosteten Seite](https://oth-aw-meiller.github.io/artree/)
